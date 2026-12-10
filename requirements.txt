@@ -1,0 +1,13 @@
+streamlit
+PyMuPDF
+pdf2docx
+python-docx
+Pillow
+streamlit-image-coordinates
+pdfplumber
+pandas
+openpyxl
+python-pptx
+cryptography
+pyhanko
+pyhanko-certvalidator
